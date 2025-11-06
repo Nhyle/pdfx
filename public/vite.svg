@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+  <!-- Brand circle background -->
+  <circle cx="128" cy="128" r="116" fill="#D32F2F"/>
+  <!-- Document shape -->
+  <rect x="76" y="60" width="104" height="136" rx="8" fill="#FFFFFF"/>
+  <!-- Folded corner -->
+  <polygon points="180,60 180,88 208,60" fill="#FFEBEE"/>
+  <!-- Lines representing content -->
+  <rect x="92" y="92" width="72" height="10" fill="#BDBDBD"/>
+  <rect x="92" y="116" width="72" height="10" fill="#BDBDBD"/>
+  <rect x="92" y="140" width="44" height="10" fill="#BDBDBD"/>
+</svg>

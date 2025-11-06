@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- White document body -->
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M26,18h56v76h-56z"/>
+    <!-- Folded corner -->
+    <path
+        android:fillColor="#FFEBEE"
+        android:pathData="M82,18v18l18,-18z"/>
+    <!-- Content lines -->
+    <path android:fillColor="#BDBDBD" android:pathData="M32,40h44v4h-44z"/>
+    <path android:fillColor="#BDBDBD" android:pathData="M32,52h44v4h-44z"/>
+    <path android:fillColor="#BDBDBD" android:pathData="M32,64h28v4h-28z"/>
+</vector>

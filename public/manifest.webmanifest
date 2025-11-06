@@ -1,0 +1,18 @@
+{
+  "name": "Fotoğraftan PDF",
+  "short_name": "PDFX",
+  "description": "Fotoğrafları tek PDF'e dönüştür – işlemler cihazınızda, gizlilik dostu.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#0b1220",
+  "theme_color": "#D32F2F",
+  "icons": [
+    {
+      "src": "/vite.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}

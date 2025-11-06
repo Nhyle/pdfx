@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="tr">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <link rel="manifest" href="/manifest.webmanifest" />
+    <meta name="theme-color" content="#D32F2F" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Fotoğraftan PDF</title>
+    <meta name="description" content="Çoklu görselleri tek PDF'e dönüştürün. Tamamen tarayıcıda, gizlilik dostu." />
+  </head>
+  <body>
+    <div class="container">
+      <header>
+        <h1>Fotoğraftan PDF</h1>
+        <p class="subtitle">Fotoğrafları tek PDF'e dönüştür. Tamamen cihazında çalışır.</p>
+      </header>
+
+      <section class="uploader">
+        <label class="file-picker">
+          <input id="file-input" type="file" accept="image/*" multiple />
+          <span>Görselleri seç veya buraya sürükle</span>
+        </label>
+        <div id="drop-area" class="drop-area">Sürükleyip bırakabilirsiniz</div>
+      </section>
+
+      <section class="controls">
+        <div class="control-row">
+          <label>Sayfa Boyutu
+            <select id="format-select">
+              <option value="a4" selected>A4</option>
+              <option value="letter">Letter</option>
+            </select>
+          </label>
+          <label>Yön
+            <select id="orientation-select">
+              <option value="portrait" selected>Dikey</option>
+              <option value="landscape">Yatay</option>
+            </select>
+          </label>
+          <label>Kenar Boşluğu (mm)
+            <input id="margin-input" type="number" min="0" max="50" value="5" />
+          </label>
+          <label>Yerleşim
+            <select id="fit-select">
+              <option value="contain" selected>Contain (tam sığdır)</option>
+              <option value="cover">Cover (taşsa kırp)</option>
+            </select>
+          </label>
+          <label>Dosya Adı
+            <input id="filename-input" type="text" value="belgeler.pdf" />
+          </label>
+          <label>Kalite (JPEG)
+            <input id="quality-input" type="range" min="0.3" max="1" step="0.05" value="0.85" />
+            <small id="quality-label" class="meta">85%</small>
+          </label>
+          <label>Maks. Çözünürlük
+            <select id="maxres-select">
+              <option value="0" selected>Orijinal</option>
+              <option value="2000">Uzun kenar 2000px</option>
+              <option value="1500">Uzun kenar 1500px</option>
+              <option value="1000">Uzun kenar 1000px</option>
+            </select>
+          </label>
+          <label>Sayfa Düzeni
+            <select id="perpage-select">
+              <option value="1" selected>Sayfa başına 1 görsel</option>
+              <option value="2">Sayfa başına 2 görsel (yan yana)</option>
+              <option value="4">Sayfa başına 4 görsel (2×2)</option>
+            </select>
+          </label>
+        </div>
+        <div class="actions">
+          <button id="generate-btn" class="primary">PDF Oluştur</button>
+          <button id="clear-btn" class="secondary">Temizle</button>
+          <span id="progress" class="meta" aria-live="polite" style="margin-left:8px;"></span>
+        </div>
+      </section>
+
+      <section>
+        <h2>Seçilen Görseller</h2>
+        <div id="stats" class="meta" aria-live="polite"></div>
+        <div id="image-list" class="image-list empty">Henüz görsel yok</div>
+      </section>
+
+      <section style="margin-top:16px;">
+        <h2>Geri Bildirim</h2>
+        <p class="meta">Hızlıca fikir veya sorun iletmek için:</p>
+        <div class="actions">
+          <textarea id="feedback-text" rows="3" placeholder="Önerin veya sorununuz..." style="flex:1; padding:8px; border-radius:8px; border:1px solid var(--border); background:#0b1220; color:var(--text);"></textarea>
+          <button id="feedback-send" class="secondary">Gönder</button>
+        </div>
+      </section>
+
+      <footer>
+        <small>Gizlilik: Tüm işlemler tarayıcınızda yapılır, dosyalar sunucuya yüklenmez. <a href="/privacy.html" target="_blank">Gizlilik Politikası</a></small>
+      </footer>
+    </div>
+
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
