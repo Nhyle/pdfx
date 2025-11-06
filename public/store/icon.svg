@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="512" height="512" viewBox="0 0 512 512" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#D32F2F"/>
+      <stop offset="100%" stop-color="#B71C1C"/>
+    </linearGradient>
+    <filter id="ds" x="-50%" y="-50%" width="200%" height="200%">
+      <feOffset dy="6" result="off"/>
+      <feGaussianBlur in="off" stdDeviation="10" result="blur"/>
+      <feColorMatrix in="blur" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 0.25 0"/>
+    </filter>
+  </defs>
+  <!-- Brand red circular background -->
+  <circle cx="256" cy="256" r="224" fill="url(#bgGrad)"/>
+
+  <!-- Document shape -->
+  <g filter="url(#ds)">
+    <path d="M176 128h144l56 56v200c0 22-18 40-40 40H176c-22 0-40-18-40-40V168c0-22 18-40 40-40z" fill="#FFFFFF"/>
+    <!-- Folded corner -->
+    <path d="M320 128v56c0 8 6 14 14 14h56l-70-70z" fill="#F1F5F9"/>
+    <!-- Content lines -->
+    <rect x="196" y="212" width="160" height="14" rx="7" fill="#D0D7E2"/>
+    <rect x="196" y="246" width="160" height="14" rx="7" fill="#D0D7E2"/>
+    <rect x="196" y="280" width="124" height="14" rx="7" fill="#D0D7E2"/>
+  </g>
+
+  <!-- Subtle highlight on circle -->
+  <ellipse cx="256" cy="188" rx="170" ry="110" fill="#FFFFFF" opacity="0.08"/>
+</svg>

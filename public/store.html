@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="tr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Store Assets – Fotoğraftan PDF</title>
+    <style>
+      :root {
+        --bg: #0b1220;
+        --text: #e5e7eb;
+        --muted: #94a3b8;
+        --brand: #D32F2F;
+      }
+      body { font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif; background: var(--bg); color: var(--text); margin: 0; }
+      .wrap { max-width: 980px; margin: 0 auto; padding: 28px; }
+      h1 { font-size: 22px; margin: 0 0 12px; }
+      p { color: var(--muted); margin: 0 0 16px; }
+      .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 18px; }
+      .card { background: #0f172a; border: 1px solid #1f2937; border-radius: 12px; padding: 16px; }
+      .card h2 { font-size: 16px; margin: 0 0 8px; }
+      .card a { color: var(--brand); text-decoration: none; }
+      .preview { display: flex; align-items: center; justify-content: center; background: #0f172a; border-radius: 12px; padding: 12px; }
+      .note { font-size: 13px; color: var(--muted); }
+      img, svg { max-width: 100%; height: auto; border-radius: 8px; }
+      code { background:#0f172a; padding:2px 6px; border-radius:6px; }
+    </style>
+  </head>
+  <body>
+    <div class="wrap">
+      <h1>Store Assets – Fotoğraftan PDF</h1>
+      <p>Play Console için hazırlanan minimal set. SVG master dosyalarını PNG/JPG’e dönüştürüp yükleyebilirsiniz.</p>
+
+      <div class="grid">
+        <div class="card">
+          <h2>Uygulama İkonu (512×512)</h2>
+          <div class="preview">
+            <img src="/store/icon.svg" alt="512x512 App Icon" />
+          </div>
+          <p class="note">Dosya: <a href="/store/icon.svg" download>icon.svg</a> — PNG’e dönüştürme için öneri: <code>İllustrator/Sketch/Figma</code> ya da <code>inkscape</code>.
+          <br/>Export: <a href="/store/icon-512.png" download>icon-512.png</a></p>
+        </div>
+
+        <div class="card">
+          <h2>Öne Çıkar Görseli (1024×500)</h2>
+          <div class="preview">
+            <img src="/store/feature-graphic.svg" alt="1024x500 Feature Graphic" />
+          </div>
+          <p class="note">Dosya: <a href="/store/feature-graphic.svg" download>feature-graphic.svg</a> — PNG/JPG’e dönüştürüp yükleyin.
+          <br/>Export: <a href="/store/feature-graphic-1024x500.png" download>feature-graphic-1024x500.png</a> · <a href="/store/feature-graphic-1024x500.jpg" download>feature-graphic-1024x500.jpg</a></p>
+        </div>
+      </div>
+
+      <h2 style="margin-top:28px">Ekran Görüntüleri (öneri)</h2>
+      <p class="note">Gerçek cihazdan ekran görüntüleri alın: ana ekran, görsel seçimi, PDF oluşturma, paylaşım. Önerilen boyutlar: <code>1080×1920</code> veya cihazınızın doğal çözünürlüğü.</p>
+    </div>
+  </body>
+</html>

@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="1024" height="500" viewBox="0 0 1024 500" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0b1220"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+    <linearGradient id="red" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#D32F2F"/>
+      <stop offset="100%" stop-color="#B71C1C"/>
+    </linearGradient>
+    <filter id="ds" x="-50%" y="-50%" width="200%" height="200%">
+      <feOffset dy="6" result="off"/>
+      <feGaussianBlur in="off" stdDeviation="10" result="blur"/>
+      <feColorMatrix in="blur" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 0.25 0"/>
+    </filter>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1024" height="500" fill="url(#bg)"/>
+
+  <!-- Left emblem: brand icon in a circle -->
+  <g transform="translate(90,100)">
+    <circle cx="150" cy="150" r="140" fill="url(#red)"/>
+    <g filter="url(#ds)" transform="translate(50,50)">
+      <path d="M70 20h120l46 46v164c0 18-14 32-32 32H70c-18 0-32-14-32-32V52c0-18 14-32 32-32z" fill="#FFFFFF"/>
+      <path d="M190 20v46c0 6 5 11 11 11h46l-57-57z" fill="#F1F5F9"/>
+      <rect x="86" y="98" width="120" height="12" rx="6" fill="#D0D7E2"/>
+      <rect x="86" y="126" width="120" height="12" rx="6" fill="#D0D7E2"/>
+      <rect x="86" y="154" width="92" height="12" rx="6" fill="#D0D7E2"/>
+    </g>
+  </g>
+
+  <!-- Right text -->
+  <g transform="translate(380,140)">
+    <text x="0" y="0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="56" font-weight="700" fill="#FFFFFF">
+      Fotoğraftan PDF
+    </text>
+    <text x="0" y="48" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="22" font-weight="500" fill="#94A3B8">
+      Fotoğrafları tek PDF’e dönüştür – tamamen cihazınızda
+    </text>
+  </g>
+
+  <!-- Subtle decor lines -->
+  <rect x="380" y="240" width="420" height="8" rx="4" fill="#1F2937"/>
+  <rect x="380" y="268" width="360" height="8" rx="4" fill="#1F2937"/>
+</svg>
